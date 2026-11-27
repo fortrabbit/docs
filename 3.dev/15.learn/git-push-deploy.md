@@ -54,7 +54,7 @@ The [deployment intro](/1.platform/06.deployment/01.intro.md) covers the pipelin
 - Have [Git installed](/3.dev/15.learn/git-intro.md) on the local machine.
 - Have a [GitHub](https://github.com) account.
 - Have a PHP project: plain PHP, a framework or a CMS.
-- Have a fortrabbit account, the :ContentLink{href="/signup" text="free trial" prefix="dash"} is enough.
+- Have a fortrabbit account, the :ContentLink{href="/sign-in" text="free trial" prefix="dash"} is enough.
 
 ## Step 1: Put the project in a Git repo
 
