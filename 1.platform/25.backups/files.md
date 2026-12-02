@@ -1,7 +1,7 @@
 ---
 created: 2023-08-01
-updated: 2026-11-16
-reviewed: 2026-11-16
+updated: 2026-12-02
+reviewed: 2026-12-02
 reviewer: fl
 title: Backup files
 description: 'What a fortrabbit backup archive contains — the full file system plus a database dump — and how to use it to restore a website.'
@@ -26,7 +26,7 @@ topics:
 
 The [backup component](/1.platform/09.components/05.backups.md) creates archives of an [environment](/1.platform/10.objects/02.environment.md), and its plan sets how many are kept. An archive holds:
 
-- Files: the file system of the environment, without the [excludes](#excludes)
+- Files: the `www` folder and the [home directory](/1.platform/05.code-access/05.directories.md#home) of the environment, without the [excludes](#excludes)
 - Database: a dump, when the [MySQL component](/1.platform/09.components/02.mysql.md) is booked
 
 ## Download
