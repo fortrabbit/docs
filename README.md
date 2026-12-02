@@ -215,7 +215,8 @@ When creating new files:
 - €23 < without space char
 - $23 < without space char
 - **add-on** — add-ons, ~~Add-on~~, ~~Add-On~~, ~~AddOn~~
-- **component** ~~plan~~
+- **component** — a part of an environment, like PHP or MySQL
+- **plan** — one size of a component, like XS or MD; ~~size~~, ~~tier~~
 - **main domain**
 - **e-mail** — ~~eMail~~, ~~email~~, ~~Email~~, ~~E-Mail~~
 - **free trial** — ~~test flight~~, ~~test drive~~
