@@ -174,18 +174,14 @@ When creating new files:
 
 ### fortrabbit owned words and common casing
 
-- **account** — ~~profile~~, ~~account~~
+Domain terms such as app, environment, component, plan, payment method, cron job, root path and free trial are defined in the [glossary](1.platform/10.objects/30.glossary.md). Use the word in each heading there, never a word from its "Also called" line as a name for that concept. The list below covers casing and other words.
+
 - **events** ~~history~~, ~~diary~~, ~~log~~, ~~activities~~
 - **app URL**
-- **app** — ~~app~~, ~~website~~, ~~application~~
-- **payment method** ~~bc~~
-- **cron job** — ~~cron~~, ~~cron job~~
-- **dashboard** — ~~control panel~~, ~~console~~
 - **fortrabbit**
 - **docs** — ~~documentation~~, ~~handbook~~, ~~help~~
 - **HTTP** — ~~http~~
 - **HTTPS** — ~~https~~
-- **root path** ~~document root~~, ~~doc root~~
 - **terminal** ~~Terminal~~, ~~shell~~, ~~bash~~
 - **URL** — ~~Url~~, ~~url~~
 
@@ -215,22 +211,16 @@ When creating new files:
 - €23 < without space char
 - $23 < without space char
 - **add-on** — add-ons, ~~Add-on~~, ~~Add-On~~, ~~AddOn~~
-- **component** — a part of an environment, like PHP or MySQL
-- **plan** — one size of a component, like XS or MD; ~~size~~, ~~tier~~
-- **main domain**
 - **e-mail** — ~~eMail~~, ~~email~~, ~~Email~~, ~~E-Mail~~
-- **free trial** — ~~test flight~~, ~~test drive~~
 - **host** — ~~server~~
 - a space char belongs before the unit
 - **MySQL** — ~~MySql~~
 - **OPcache** — ~~OPCache~~ ~~Opcache~~
 - **node** — ~~server~~
 - **non-persistent storage** — ~~storageless~~
-- **payment details** — ~~complete account~~, ~~payment credentials~~
 - **PHP requests** — ~~requests~~
 - **PHP response time** — ~~response time~~
 - **PHP** — ~~Php~~
-- **Scale** — ~~upgrade~~
 - **session time**
 - **SFTP**
 - **SSH Key** — ~~pubkey~~, ~~public SSH key~~
