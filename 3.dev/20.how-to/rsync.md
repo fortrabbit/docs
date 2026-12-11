@@ -1,7 +1,7 @@
 ---
 created: 2023-07-19
-updated: 2026-11-16
-reviewed: 2026-11-16
+updated: 2026-12-11
+reviewed: 2026-12-11
 reviewer: fl
 title: Sync files with rsync
 description: 'Sync files between a local machine and fortrabbit with rsync over SSH: up, down, dry runs, excludes and deleting obsolete files.'
@@ -48,7 +48,7 @@ $ frbit files push web/uploads -e {{app-name}}/{{app-env-name}}
 $ frbit files pull web/uploads -e {{app-env-id}} --dry-run --delete
 ```
 
-There is one path, not a source and a destination: `web/uploads` syncs `/data/www/web/uploads` on the environment with `./web/uploads` locally. Without a path, the whole project folder syncs. `--dry-run`, `--delete` and `--exclude` are the only rsync options it passes on. A push asks to type the environment ID first. Use plain rsync for other options or for different paths on each side.
+Each path names the same folder on both sides: `web/uploads` syncs `/data/www/web/uploads` on the environment with `./web/uploads` locally. Several paths sync in one go, such as `frbit files push content users public/assets`, and a push skips paths that don't exist locally. Without a path, the whole project folder syncs. `--dry-run`, `--delete` and `--exclude` are the only rsync options it passes on. A push asks to type the environment ID first. Use plain rsync for other options or for different paths on each side.
 
 ## Commands
 
