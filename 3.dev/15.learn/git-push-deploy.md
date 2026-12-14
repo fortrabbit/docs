@@ -1,7 +1,7 @@
 ---
 created: 2026-06-12
-updated: 2026-10-23
-reviewed: 2026-10-23
+updated: 2026-12-14
+reviewed: 2026-12-14
 reviewer: fl
 ai: co-authored
 title: Deploy PHP with a git push
@@ -89,7 +89,7 @@ This also works the other way around: when creating an app on fortrabbit, the Gi
 ## Step 3: Connect the repo to fortrabbit
 
 1. Sign up or log in with GitHub.
-2. This installs the [fortrabbit GitHub App](/1.platform/06.deployment/02.github-app.md) on GitHub.
+2. Install the [fortrabbit GitHub App](/1.platform/06.deployment/02.github-app.md) on the account or organization that owns the repo.
 3. On fortrabbit, create an [app](/1.platform/10.objects/01.app.md).
 4. Pick the repository and branch:
 
