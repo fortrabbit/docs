@@ -1,7 +1,7 @@
 ---
 created: 2023-07-19
-updated: 2026-10-23
-reviewed: 2026-10-23
+updated: 2027-01-01
+reviewed: 2027-01-01
 reviewer: fl
 title: Upgrade the PHP version
 description: 'Upgrade the PHP version of a fortrabbit environment: update dependencies locally, test, switch the version in the dashboard, deploy.'
@@ -23,10 +23,13 @@ faq:
   - question: Can I switch back to the previous PHP version on fortrabbit?
     answer: Yes, select it again in the PHP settings of the environment, as long as that version is still available. Retired versions can no longer be selected.
   - question: What happens when my PHP version reaches end of life?
-    answer: It stays available as is, without security fixes, and can cost a monthly fee on top of the PHP component. When fortrabbit retires the version, environments still on it are upgraded to the next newer version.
+    answer: It stays available as is, without security fixes, for a monthly fee on top of the PHP component. When fortrabbit retires the version, environments still on it are upgraded to the next newer version.
     links:
       - title: Legacy PHP versions
         route: /platform/settings/php#legacy-php-versions
+      - title: Legacy PHP prices
+        route: /pricing/details#legacy-php-versions
+        property: www
       - title: Update policies
         route: /legal/policies/update-policies
         property: www
@@ -37,7 +40,7 @@ faq:
 Each environment runs one PHP version, set in the PHP settings in the dashboard. It applies to the environment, the deployment service and [jobs](/1.platform/09.components/07.jobs.md).
 
 - **Latest version** keeps the environment on the newest available PHP version.
-- **A pinned version** stays as it is until fortrabbit retires it. Versions past their end of life can cost extra, see [legacy PHP versions](/1.platform/07.settings/06.php.md#legacy-php-versions).
+- **A pinned version** stays as it is until fortrabbit retires it. [Legacy PHP versions](/1.platform/07.settings/06.php.md#legacy-php-versions), those past their end of life, cost extra. See the :ContentLink{text="prices" href="/pricing/details#legacy-php-versions" prefix="www"}.
 
 New PHP versions arrive some time after their release, once the first patch release is out and the extensions are updated. See the [update policies](https://www.fortrabbit.com/legal/policies/update-policies).
 
